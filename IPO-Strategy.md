@@ -9,7 +9,7 @@ External: yahoo api
 sqlite3
 pandas
 pyplot
-
+zenhub for github
 
 
 ## Tasks:
