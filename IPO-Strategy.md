@@ -1,13 +1,16 @@
-Environment:
+## Data Sources:
 
-download the data.tgz file to savant-torrey-ranch/out/  and unzip it(tar zxvf) 
-download the savant.db file to savant-torrey-ranch/out/
+tick data: download the data.tgz file to savant-torrey-ranch/out/  and unzip it(tar zxvf) 
+sqlite: download the savant.db file to savant-torrey-ranch/out/
+External: yahoo api
 
-Tools:
+
+## Tools:
 sqlite3
 pandas
 pyplot
 
-Tasks:
 
+
+## Tasks:
 See issues: 
