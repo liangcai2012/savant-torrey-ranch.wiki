@@ -3,6 +3,7 @@
 tick data: download the data.tgz file to savant-torrey-ranch/out/  and unzip it(tar zxvf) 
 sqlite: download the savant.db file to savant-torrey-ranch/out/
 External: yahoo api
+iposcoop: download iposcoop.csv (col 3: symbol, col 11: rating)
 
 
 ## Tools:
