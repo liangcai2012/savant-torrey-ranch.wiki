@@ -28,3 +28,30 @@ get_low_price()
 get_high_percent_change()
 get_low_percent_change()
 get_volume()
+
+
+
+
+## IPO Open price excess in N days
+1     649
+-1     172
+ 2      32
+ 4      20
+ 3      17
+ 6      12
+ 7      12
+ 5      10
+ 11      9
+ 8       8
+ 10      8
+ 14      7
+ 16      7
+ 12      6
+ 13      5
+ 15      4
+ 17      4
+ 18      4
+ 9       3
+ 19      1
+ 22      1
+dtype: int64 
