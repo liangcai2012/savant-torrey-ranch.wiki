@@ -32,78 +32,54 @@ get_volume()
 
 
 
-## IPO Open price excess in N days
+## IPO Open price excess i% in N days
 ```
-# not including the first day:
-1     649
--1     172
- 2      32
- 4      20
- 3      17
- 6      12
- 7      12
- 5      10
- 11      9
- 8       8
- 10      8
- 14      7
- 16      7
- 12      6
- 13      5
- 15      4
- 17      4
- 18      4
- 9       3
- 19      1
- 22      1
-dtype: int64 
-```
-
-```
-# including the first day
- 0     925
--1      28
- 1      14
- 4       6
- 2       3
- 15      2
- 7       2
- 6       2
- 16      1
- 14      1
- 13      1
- 12      1
- 10      1
- 18      1
- 8       1
- 3       1
- 9       1
+exceed by 2%
+ 0    694
+-1    199
+ 1     49
+ 2     21
+ 4     17
+ 3     11
 dtype: int64
-```
-```
-# days to execcess 5% of open price
- 0     436
--1     281
- 1      75
- 2      34
- 3      17
- 4      15
- 5      15
- 13     13
- 7      13
- 9      10
- 6      10
- 10      9
- 12      9
- 8       9
- 18      8
- 15      8
- 17      7
- 16      6
- 11      5
- 14      4
- 19      3
- 20      3
- 21      1
+exceed by 1%
+ 0    819
+-1    111
+ 1     31
+ 4     13
+ 2     12
+ 3      5
+dtype: int64
+exceed by 0%
+ 0    925
+-1     42
+ 1     14
+ 4      6
+ 2      3
+ 3      1
+dtype: int64
+exceed by 5%
+ 0    436
+-1    414
+ 1     75
+ 2     34
+ 3     17
+ 4     15
+dtype: int64
+exceed by 4%
+ 0    500
+-1    358
+ 1     72
+ 2     29
+ 4     20
+ 3     12
+dtype: int64
+exceed by 3%
+ 0    574
+-1    293
+ 1     64
+ 2     26
+ 4     23
+ 3     11
 dtype: int64
 ```
